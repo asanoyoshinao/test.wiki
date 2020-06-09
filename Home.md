@@ -1,6 +1,6 @@
 # •ñ‘E‹Zpƒƒ‚
 ![](tmemo.gif)
-[Asano/ƒÓ(. .)ƒƒ‚](Asano)
+[Asano/ƒÓ(. .)ƒƒ‚](Asano/)
 Okunaka/ƒÓ(. .)ƒƒ‚
 Chatani/ƒÓ(. .)ƒƒ‚
 
