@@ -1,5 +1,8 @@
-Welcome to the test wiki!
-![](images/aaa/1.png)
+# 報告書・技術メモ
+![](tmemo.gif)
+[Asano/φ(. .)メモ](Asano)
+Okunaka/φ(. .)メモ
+Chatani/φ(. .)メモ
 
-[small16_300](attachments/small16_300.stl)
-aaa
+# ユーティリティ・ツール
+![](aicon69.png)
